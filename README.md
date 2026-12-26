@@ -16,10 +16,11 @@
 
 ## English
 
-A lightweight Android TV overlay widget: clock, date, current weather and city
-shown on top of YouTube, Media Station X and other apps. Built as a native Java
-app with no third-party libraries. Requires **Android TV / Google TV 5.0+
-(API 21)** and is controlled with a remote.
+A lightweight **Android TV clock and weather overlay widget** (APK): clock,
+date, current weather and city shown on top of YouTube, Media Station X and
+other apps. Download this Android TV clock and weather widget for Google TV,
+Android TV boxes and remotes — a native Java app with no third-party libraries.
+Requires **Android TV / Google TV 5.0+ (API 21)** and is controlled with a remote.
 
 ### Screenshots
 
@@ -113,10 +114,11 @@ by DeepSeek 1214.
 
 ## Русский
 
-Лёгкий виджет для Android TV: часы, дата, текущая погода и город поверх
-YouTube, Media Station X и других приложений. Нативное приложение на Java без
-сторонних библиотек. Нужен **Android TV / Google TV 5.0+ (API 21)**, управление
-пультом.
+Лёгкий **виджет часов и погоды для Android TV** (APK): часы, дата, текущая
+погода и город поверх YouTube, Media Station X и других приложений. Скачать
+виджет часов и погоды для Android TV и Google TV можно одним APK — это нативное
+приложение на Java без сторонних библиотек, рассчитанное на телевизоры,
+приставки и управление пультом. Нужен **Android TV / Google TV 5.0+ (API 21)**.
 
 ### Скриншоты
 
